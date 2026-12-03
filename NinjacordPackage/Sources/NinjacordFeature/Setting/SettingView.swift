@@ -227,6 +227,11 @@ struct SettingView: View {
                     }, header: {
                         Text("アプリ情報")
                             .foregroundStyle(Color.appTextSecondary)
+                    }, footer: {
+                        // 著作権表示は、ライセンスを開かなくても見える場所にも出す
+                        Text(verbatim: AppInfo.copyright)
+                            .foregroundStyle(Color.appTextSecondary)
+                            .accessibilityIdentifier("setting_copyright")
                     })
 
                     NativeAdRow(model: model)

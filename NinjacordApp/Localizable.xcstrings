@@ -1101,6 +1101,22 @@
         }
       }
     },
+    "このアプリの内容を、許可なく複製・再配布することはできません。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The contents of this app may not be copied or redistributed without permission."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このアプリの内容を、許可なく複製・再配布することはできません。"
+          }
+        }
+      }
+    },
     "このメッセージを削除しますか？" : {
       "localizations" : {
         "en" : {
@@ -4201,6 +4217,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "色・フィールド・画像・フッターなども"
+          }
+        }
+      }
+    },
+    "著作権" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copyright"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "著作権"
           }
         }
       }

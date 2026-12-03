@@ -29,6 +29,25 @@ struct LicenseView: View {
             Color.appBackground
                 .ignoresSafeArea()
             List {
+                // このアプリ自身の権利を先に書き、ライブラリのライセンスと分ける
+                Section(content: {
+                    VStack(alignment: .leading, spacing: 4) {
+                        // 権利の表示は言語によらず同じ文字にする（訳さない）
+                        Text(verbatim: "\(AppInfo.copyright). All rights reserved.")
+                            .foregroundStyle(Color.appTextPrimary)
+                            .accessibilityIdentifier("license_copyright")
+
+                        Text("このアプリの内容を、許可なく複製・再配布することはできません。")
+                            .font(.footnote)
+                            .foregroundStyle(Color.appTextSecondary)
+                            .accessibilityIdentifier("license_copyright_notice")
+                    }
+                    .listRowBackground(Color.appSurface)
+                }, header: {
+                    Text("著作権")
+                        .foregroundStyle(Color.appTextPrimary)
+                })
+
                 Section(content: {
                     ForEach(Library.libraries, id: \.name) { library in
                         Button {
