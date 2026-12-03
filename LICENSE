@@ -1,0 +1,31 @@
+Copyright (c) 2024 Takumi Muraishi. All rights reserved.
+
+This repository is public so that its development history can be read.
+It is NOT open source, and no license is granted.
+
+Except as permitted by applicable law or by the GitHub Terms of Service
+(viewing and forking this repository on GitHub), you may not copy, modify,
+merge, publish, distribute, sublicense, sell, or submit to any app store any
+part of this repository without prior written permission from the copyright
+holder. This applies to everything in the repository that the copyright
+holder owns, including:
+
+- the source code, project files, scripts and workflows
+- the artwork (characters, backgrounds, items, logo and app icon)
+- the App Store text, screenshots and creative assets
+- the documentation
+
+The name, the icon and the characters of the app built from this repository
+identify that app. They may not be used to name, present or promote any other
+app or product.
+
+Third-party materials
+
+Materials in this repository that belong to other owners (for example fonts,
+music, sound effects and Swift packages resolved by Xcode) stay under their
+own licenses. This notice does not change those licenses.
+
+THE CONTENTS OF THIS REPOSITORY ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR
+ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE CONTENTS OF THIS
+REPOSITORY.
