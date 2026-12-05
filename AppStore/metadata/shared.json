@@ -4,7 +4,7 @@
     "supportUrl は Apple の審査で実際に開かれるので、必ず到達できる URL にすること（アプリの「お問い合わせ」と同じフォーム）。",
     "marketingUrl は任意。消すと App Store Connect 側の値をそのまま残す。",
     "privacyPolicyUrl は App 情報のプライバシーポリシー URL で必須。全言語に同じ URL を入れる。アプリの設定画面のプライバシーポリシー（PrivacyPolicyView）と同じページにする。",
-    "copyright はバージョンの著作権表示で必須。年は権利を得た年（最初のリリースの年）なので、リリースのたびに変えなくてよい。Apple の説明の例（「2008 Acme Inc.」）に合わせて © は付けない。"
+    "copyright はバージョンの著作権表示で必須。年は権利を得た年（最初のリリースの年）なので、リリースのたびに変えなくてよい。© は App Store Connect が自動で付けるので書かない（書くと二重になる）。App Store では「© 2024 Takumi Muraishi」と出て、アプリ内の表示（AppInfo.copyright）とそろう。"
   ],
   "supportUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc4DiUAcjKlrchuefXxehD-BgCEhGVomX6NOwtijWiE0yJAlQ/viewform",
   "marketingUrl": "https://shilokuma.jp/",
